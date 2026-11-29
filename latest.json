@@ -1,10 +1,10 @@
 {
  "package": "com.mohamed.hodory",
- "version": "0.9.27",
- "code": 124,
- "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.27-debug/Hodory-v0.9.27-debug.apk",
- "sha256": "d58fff8be64252f15f2a1759ddf2daec7fe5379c57c31015db73b865653d2a22",
+ "version": "0.9.28",
+ "code": 125,
+ "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.28-debug/Hodory-v0.9.28-debug.apk",
+ "sha256": "03aaad86854677a7fbbb0855c1864b76d0b13d5d677df240401cfcbf4bc32392",
  "size": 83445133,
- "notes": "إصلاح نطق الإشعارات، زرار ظاهر للمدير والموظف، جملة جديدة",
+ "notes": "تهيئة مسبقة لمحرك النطق واختيار أفضل صوت عربي",
  "cert_sha256": "e165eed1163bb3883e43e630360c3e83c8060bcb5f7de7a5975d60b1d0f65a15"
 }
