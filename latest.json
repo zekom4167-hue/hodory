@@ -1,10 +1,10 @@
 {
  "package": "com.mohamed.hodory",
- "version": "0.9.24",
- "code": 121,
- "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.24-debug/Hodory-v0.9.24-debug.apk",
- "sha256": "c36368af1327c2f195638eaecf5bedc46de47ec5c9fcd9c2538e3221808a051c",
- "size": 170841853,
- "notes": "استيراد الموظفين من Excel، طلبات الخطابات والاستقالة، تقرير العمالة اليومي، وكشف المرتب للموظف.",
+ "version": "0.9.25",
+ "code": 122,
+ "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.25-debug/Hodory-v0.9.25-debug.apk",
+ "sha256": "476cf888d7696d4b9cd54ec8f767dd68158c02d7766dfbfc8fac1b1c224f9ca9",
+ "size": 83441037,
+ "notes": "كسر الاستراحة، نبض الوردية، توقع تكلفة العمالة مقابل الميزانية",
  "cert_sha256": "e165eed1163bb3883e43e630360c3e83c8060bcb5f7de7a5975d60b1d0f65a15"
 }
