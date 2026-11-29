@@ -1,10 +1,10 @@
 {
  "package": "com.mohamed.hodory",
- "version": "0.9.26",
- "code": 123,
- "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.26-debug/Hodory-v0.9.26-debug.apk",
- "sha256": "e49c1c78456fe2933e84f599f617a15cc61dd04cc69db0e6234c604b7e4d6254",
- "size": 83441037,
- "notes": "نطق الإشعارات (اختياري)، أيقونة إشعار جديدة، تنبيهات قبول/رفض الطلب وانتهاء المستندات",
+ "version": "0.9.27",
+ "code": 124,
+ "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.27-debug/Hodory-v0.9.27-debug.apk",
+ "sha256": "d58fff8be64252f15f2a1759ddf2daec7fe5379c57c31015db73b865653d2a22",
+ "size": 83445133,
+ "notes": "إصلاح نطق الإشعارات، زرار ظاهر للمدير والموظف، جملة جديدة",
  "cert_sha256": "e165eed1163bb3883e43e630360c3e83c8060bcb5f7de7a5975d60b1d0f65a15"
 }
