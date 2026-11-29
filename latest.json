@@ -1,10 +1,10 @@
 {
  "package": "com.mohamed.hodory",
- "version": "0.9.25",
- "code": 122,
- "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.25-debug/Hodory-v0.9.25-debug.apk",
- "sha256": "476cf888d7696d4b9cd54ec8f767dd68158c02d7766dfbfc8fac1b1c224f9ca9",
+ "version": "0.9.26",
+ "code": 123,
+ "url": "https://github.com/zekom4167-hue/hodory/releases/download/v0.9.26-debug/Hodory-v0.9.26-debug.apk",
+ "sha256": "e49c1c78456fe2933e84f599f617a15cc61dd04cc69db0e6234c604b7e4d6254",
  "size": 83441037,
- "notes": "كسر الاستراحة، نبض الوردية، توقع تكلفة العمالة مقابل الميزانية",
+ "notes": "نطق الإشعارات (اختياري)، أيقونة إشعار جديدة، تنبيهات قبول/رفض الطلب وانتهاء المستندات",
  "cert_sha256": "e165eed1163bb3883e43e630360c3e83c8060bcb5f7de7a5975d60b1d0f65a15"
 }
